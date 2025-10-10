@@ -287,7 +287,7 @@ a {
 
 .header-notifications-list {
 	position: relative;
-	height: 360px;
+	/* height: 360px; */
     overflow-y: scroll;
 }
 
@@ -336,7 +336,7 @@ a {
 }
 
 .sidebar-wrapper .sidebar-header .logo-img {
-    width: 35px;
+    width: 100px;
 }
 
 .sidebar-wrapper .sidebar-header .logo-name h5{
